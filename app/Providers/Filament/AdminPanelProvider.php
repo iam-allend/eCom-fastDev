@@ -54,13 +54,13 @@ class AdminPanelProvider extends PanelProvider
                 SubstituteBindings::class,
                 DisableBladeIconComponents::class,
                 DispatchServingFilamentEvent::class,
-                // RoleMiddleware::class.':admin',
             ])
             ->authMiddleware([
                 Authenticate::class,
-            ]);
+            ])
             // ->canAccess(function (User $user) {
-            //     return $user->hasRole('admin');
-            // });
+            //     return $user->hasRole('admin');   // 🔥 akses hanya admin
+            // })
+        ;
     }
 }
